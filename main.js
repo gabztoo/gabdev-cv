@@ -19,7 +19,7 @@ document.addEventListener('DOMContentLoaded', () => {
       'nav.contact': 'Fale Comigo',
       'hero.greetingPrefix': 'Olá! Eu sou Gabriel Gadelha, criando',
       'hero.greetingHighlight': 'Sistemas & APIs de Alto Desempenho.',
-      'hero.description': 'De APIs REST em Django a sistemas corporativos em produção e soluções digitais na Colmeia Agência Digital, transformo requisitos complexos em softwares escaláveis e orientados a resultados.',
+      'hero.description': 'De APIs REST em Django a sistemas corporativos em produção e soluções digitais na <strong>Colmeia Agência Digital</strong>, transformo requisitos complexos em softwares escaláveis e orientados a resultados.',
       'hero.btnConnect': 'Fale Comigo',
       'hero.btnProjects': 'Ver Projetos',
       'hero.btnCv': 'Baixar CV',
@@ -30,7 +30,7 @@ document.addEventListener('DOMContentLoaded', () => {
       'about.subtitle': '// QUEM SOU EU',
       'about.title': 'Resumo Profissional',
       'about.headline': 'Desenvolvedor Backend & Full-Stack',
-      'about.p1': 'Sou desenvolvedor especializado no ecossistema <strong>Django e Python</strong> e fundador da <strong>Colmeia Agência Digital</strong>, com vasta experiência na criação end-to-end de APIs REST escaláveis, plataformas web de alto desempenho e sistemas corporativos.',
+      'about.p1': 'Sou desenvolvedor especializado no ecossistema <strong>Django e Python</strong> e fundador da <strong>Colmeia Agência Digital</strong>, com experiência prática na criação end-to-end de APIs REST escaláveis, plataformas web de alto desempenho e sistemas corporativos.',
       'about.p2': 'Possuo forte atuação em autenticação segura via <strong>JWT</strong>, permissões por papéis (RBAC), pipelines de CI/CD, testes automatizados e integração de inteligência artificial (LLMs) como aceleradores de desenvolvimento.',
       'about.eduTitle': 'Formação Acadêmica',
       'about.eduDesc': 'Análise e Desenvolvimento de Sistemas — FAMETRO (2026)',
@@ -78,7 +78,7 @@ document.addEventListener('DOMContentLoaded', () => {
       'proj.hydraDesc': 'Plataforma financeira modular de alta performance com backend PHP, interface dinâmica em React & TypeScript, containerizada via Docker e integrada à Evolution API.',
       'proj.schedTitle': 'Sistema Corporativo de Agendamentos',
       'proj.schedDesc': 'Plataforma em produção no Grupo Bringel com 20+ endpoints REST, autenticação JWT, tratamento de 1.300+ registros CSV e dashboards operacionais.',
-      'proj.perpetuoDesc': 'Gateway de orquestração de LLMs desenvolvido com FastAPI, featuring enrutamento inteligente de prompts, suporte a múltiplos provedores e arquitetura BYOK (Bring Your Own Key).',
+      'proj.perpetuoDesc': 'Gateway de orquestração de LLMs desenvolvido com FastAPI, com roteamento inteligente de prompts, suporte a múltiplos provedores e arquitetura BYOK (Bring Your Own Key).',
       'proj.waTitle': 'Motor de Automação de Notificações',
       'proj.waDesc': 'Sistema assíncrono para disparo automático de aproximadamente 2.500 notificações mensais por WhatsApp com controle de falhas e logs de auditoria.',
       'proj.logisticsTitle': 'Plataforma de Logística & Tracking',
@@ -104,30 +104,73 @@ document.addEventListener('DOMContentLoaded', () => {
       'faq.q1': 'Você está disponível para trabalho remoto ou recolocação?',
       'faq.a1': 'Sim! Estou totalmente disponível para contratação em modalidade 100% remota para empresas no Brasil ou no exterior. Além disso, estou aberto a oportunidades de recolocação internacional por minha própria conta mediante oferta de trabalho formal.',
       'faq.q2': 'Qual é a sua principal stack técnica?',
-      'faq.a2': 'Minha especialização central é o ecossistema <strong>Python / Django / FastAPI</strong> no backend e <strong>React / TypeScript / Angular</strong> no frontend, utilizando <strong>PostgreSQL / MySQL</strong> e <strong>Docker</strong> para infraestrutura. Também possuo vasta experiência em PHP.',
+      'faq.a2': 'Minha especialização central é o ecossistema <strong>Python / Django / FastAPI</strong> no backend e <strong>React / TypeScript / Angular</strong> no frontend, utilizando <strong>PostgreSQL / MySQL</strong> e <strong>Docker</strong> para infraestrutura. Também possuo experiência sólida em PHP.',
       'faq.q3': 'Como você utiliza Inteligência Artificial no seu dia a dia?',
       'faq.a3': 'Utilizo LLMs (Claude Code, OpenAI Codex, etc.) como aceleradores de engenharia para agilizar a prototipagem, criação de suítes de teste, refatoração e documentação, sempre realizando rigorosa revisão técnica de código e garantia de qualidade.',
       'faq.q4': 'Em quais idiomas você pode se comunicar?',
       'faq.a4': 'Sou falante nativo de Português e possuo nível intermediário funcional (B1) em Inglês e Espanhol, capacitado para leitura de documentações técnicas, escrita de código e comunicação profissional.',
       'contact.subtitle': '// VAMOS CONVERSAR',
       'contact.title': 'Pronto para construir soluções excepcionais?',
-      'contact.desc': 'Seja para contratação remota, projeto freelance ou desenvolvimento através da Colmeia Agência Digital, entre em contato direto!',
+      'contact.desc': 'Seja para contratação remota, projeto freelance ou desenvolvimento através da <strong>Colmeia Agência Digital</strong>, entre em contato direto!',
       'form.name': 'Seu Nome',
       'form.email': 'Seu Email',
       'form.msg': 'Sua Mensagem',
       'form.btnSend': 'Enviar Mensagem',
-      'footer.downloads': 'Baixar Currículo:'
+      'footer.downloads': 'Baixar Currículo:',
+      "meta.title": "Gabriel Gadelha | Desenvolvedor Django & Python | Colmeia Agência Digital",
+      "meta.description": "Portfólio Profissional de Gabriel Gadelha da Silva - Desenvolvedor Django, Python, Full-Stack e Fundador da Colmeia Agência Digital. Especializado em APIs REST, automação e desenvolvimento de sistemas.",
+      "ui.menuOpen": "Abrir menu",
+      "ui.menuClose": "Fechar menu",
+      "exp.ownAgency": "Agência Própria",
+      "exp.periodColmeia": "2025 – Presente | Remoto",
+      "exp.periodBringel": "Abr 2025 – Mai 2026 | Manaus, Brasil",
+      "exp.periodRecent": "Mai 2026 – Presente | Remoto",
+      "tag.geo": "Geolocalização",
+      "tag.agency": "Agência Digital",
+      "proj.colmeiaBadge": "Minha Agência Digital",
+      "proj.colmeiaBtn": "Visitar Colmeia Agência",
+      "hl.colmeia1": "Sistemas & Plataformas Web",
+      "hl.colmeia2": "Design & Alta Conversão",
+      "hl.colmeia3": "Automação & Performance",
+      "hl.sched1": "20+ REST Endpoints",
+      "hl.sched2": "Autenticação JWT",
+      "hl.perpetuo2": "Roteamento Inteligente de LLMs",
+      "hl.perpetuo3": "Arquitetura BYOK",
+      "hl.wa1": "2.500+ Mensagens/Mês",
+      "hl.wa2": "Agendamento de Tarefas",
+      "hl.wa3": "Logs de Auditoria",
+      "hl.logistics3": "Rastreamento em Tempo Real",
+      "badge.sched": "Django & Produção",
+      "badge.wa": "Automação & Mensageria",
+      "badge.logistics": "Logística & Rastreamento",
+      "skills.cat1": "Backend & Linguagens",
+      "skills.cat3": "Bancos de Dados",
+      "skills.cat4": "DevOps & Infraestrutura",
+      "skills.cat5": "Automação, Scraping & Engenharia com IA",
+      "pill.dom": "Manipulação do DOM",
+      "pill.ui": "Componentes UI/UX",
+      "pill.norm": "Normalização de Dados",
+      "pill.query": "Otimização de Queries",
+      "contact.lblAgency": "Minha Agência Digital:",
+      "contact.lblEmail": "E-mail:",
+      "form.phName": "Ex: Maria Silva",
+      "form.phEmail": "maria@empresa.com",
+      "form.phMsg": "Descreva seu projeto ou oportunidade...",
+      "form.feedback": "Abrindo seu aplicativo de e-mail... Se nada acontecer, escreva para gabrielgadelha.dev@gmail.com.",
+      "form.subject": "Contato de {name} via Portfólio",
+      "footer.founder": "Fundador da",
+      "footer.rights": "Todos os direitos reservados."
     },
     en: {
-      'nav.about': 'SOBRE',
-      'nav.experience': 'EXPERIÊNCIA',
-      'nav.projects': 'PROJETOS',
-      'nav.services': 'SERVIÇOS',
+      'nav.about': 'ABOUT',
+      'nav.experience': 'EXPERIENCE',
+      'nav.projects': 'PROJECTS',
+      'nav.services': 'SERVICES',
       'nav.faq': 'FAQS',
       'nav.contact': "Let's Connect",
       'hero.greetingPrefix': "Hi! I'm Gabriel Gadelha, building",
       'hero.greetingHighlight': 'High-Performance Systems & APIs.',
-      'hero.description': 'From Django REST APIs to production corporate systems and digital solutions at Colmeia Agência Digital, I turn complex requirements into scalable, secure software.',
+      'hero.description': 'From Django REST APIs to production corporate systems and digital solutions at <strong>Colmeia Agência Digital</strong>, I turn complex requirements into scalable, secure software.',
       'hero.btnConnect': "Let's Connect",
       'hero.btnProjects': 'See My Work',
       'hero.btnCv': 'Download CV',
@@ -219,23 +262,66 @@ document.addEventListener('DOMContentLoaded', () => {
       'faq.a4': 'I am a native Portuguese speaker and have functional B1 intermediate proficiency in English and Spanish, suitable for technical docs, code writing, and workplace communication.',
       'contact.subtitle': "// LET'S TALK",
       'contact.title': 'Ready to build exceptional software together?',
-      'contact.desc': 'Whether for remote hire, project consulting, or building digital software through Colmeia Agência Digital, reach out directly!',
+      'contact.desc': 'Whether for remote hire, project consulting, or building digital software through <strong>Colmeia Agência Digital</strong>, reach out directly!',
       'form.name': 'Your Name',
       'form.email': 'Your Email',
       'form.msg': 'Your Message',
       'form.btnSend': 'Send Message',
-      'footer.downloads': 'Download Resume:'
+      'footer.downloads': 'Download Resume:',
+      "meta.title": "Gabriel Gadelha | Django & Python Developer | Colmeia Agência Digital",
+      "meta.description": "Professional portfolio of Gabriel Gadelha da Silva - Django, Python and Full-Stack Developer, founder of Colmeia Agência Digital. Focused on REST APIs, automation and systems development.",
+      "ui.menuOpen": "Open menu",
+      "ui.menuClose": "Close menu",
+      "exp.ownAgency": "Own Agency",
+      "exp.periodColmeia": "2025 – Present | Remote",
+      "exp.periodBringel": "Apr 2025 – May 2026 | Manaus, Brazil",
+      "exp.periodRecent": "May 2026 – Present | Remote",
+      "tag.geo": "Geolocation",
+      "tag.agency": "Digital Agency",
+      "proj.colmeiaBadge": "My Digital Agency",
+      "proj.colmeiaBtn": "Visit Colmeia Agency",
+      "hl.colmeia1": "Web Systems & Platforms",
+      "hl.colmeia2": "High-Converting Design",
+      "hl.colmeia3": "Automation & Performance",
+      "hl.sched1": "20+ REST Endpoints",
+      "hl.sched2": "JWT Authentication",
+      "hl.perpetuo2": "Smart LLM Routing",
+      "hl.perpetuo3": "BYOK Architecture",
+      "hl.wa1": "2,500+ Messages/Month",
+      "hl.wa2": "Task Scheduling",
+      "hl.wa3": "Audit Logs",
+      "hl.logistics3": "Real-Time Tracking",
+      "badge.sched": "Django & Production",
+      "badge.wa": "Automation & Messaging",
+      "badge.logistics": "Logistics & Tracking",
+      "skills.cat1": "Backend & Languages",
+      "skills.cat3": "Databases",
+      "skills.cat4": "DevOps & Infrastructure",
+      "skills.cat5": "Automation, Scraping & AI Engineering",
+      "pill.dom": "DOM Manipulation",
+      "pill.ui": "UI/UX Components",
+      "pill.norm": "Data Normalization",
+      "pill.query": "Query Optimization",
+      "contact.lblAgency": "My Digital Agency:",
+      "contact.lblEmail": "Email:",
+      "form.phName": "e.g. Jane Smith",
+      "form.phEmail": "jane@company.com",
+      "form.phMsg": "Tell me about your project or opportunity...",
+      "form.feedback": "Opening your email app... If nothing happens, write to gabrielgadelha.dev@gmail.com.",
+      "form.subject": "Contact from {name} via Portfolio",
+      "footer.founder": "Founder of",
+      "footer.rights": "All rights reserved."
     },
     es: {
-      'nav.about': 'SOBRE',
-      'nav.experience': 'EXPERIÊNCIA',
-      'nav.projects': 'PROJETOS',
-      'nav.services': 'SERVIÇOS',
+      'nav.about': 'SOBRE MÍ',
+      'nav.experience': 'EXPERIENCIA',
+      'nav.projects': 'PROYECTOS',
+      'nav.services': 'SERVICIOS',
       'nav.faq': 'FAQS',
       'nav.contact': 'Contacto',
-      'hero.greetingPrefix': '¡Hola! Soy Gabriel Gadelha, criando',
-      'hero.greetingHighlight': 'Sistemas & APIs de Alto Rendimiento.',
-      'hero.description': 'Desde APIs REST en Django hasta sistemas corporativos en producción y soluciones digitales en Colmeia Agência Digital, transformo requisitos complejos en software escalable y enfocado en resultados.',
+      'hero.greetingPrefix': '¡Hola! Soy Gabriel Gadelha, creando',
+      'hero.greetingHighlight': 'Sistemas y APIs de Alto Rendimiento.',
+      'hero.description': 'Desde APIs REST en Django hasta sistemas corporativos en producción y soluciones digitales en <strong>Colmeia Agência Digital</strong>, transformo requisitos complejos en software escalable y enfocado en resultados.',
       'hero.btnConnect': 'Contacto',
       'hero.btnProjects': 'Ver Proyectos',
       'hero.btnCv': 'Descargar CV',
@@ -294,7 +380,7 @@ document.addEventListener('DOMContentLoaded', () => {
       'proj.hydraDesc': 'Plataforma financiera modular con backend PHP, frontend React/TypeScript, contenedorizada con Docker e integrada con Evolution API.',
       'proj.schedTitle': 'Sistema Corporativo de Citas',
       'proj.schedDesc': 'Sistema en producción con 20+ endpoints REST, autenticación JWT, importación de 1.300+ registros CSV y dashboards.',
-      'proj.perpetuoDesc': 'Creador de Perpetuo, gateway de orquestración de LLM con FastAPI, enrutamiento inteligente y arquitectura BYOK.',
+      'proj.perpetuoDesc': 'Gateway de orquestación de LLMs desarrollado con FastAPI, con enrutamiento inteligente de prompts, soporte multiproveedor y arquitectura BYOK (Bring Your Own Key).',
       'proj.waTitle': 'Motor de Automatización WhatsApp',
       'proj.waDesc': 'Sistema asíncrono para 2.500+ notificaciones mensuales por WhatsApp con control de fallos.',
       'proj.logisticsTitle': 'Plataforma de Logística & Seguimiento',
@@ -316,7 +402,7 @@ document.addEventListener('DOMContentLoaded', () => {
       'skills.subtitle': '// STACK TÉCNICO',
       'skills.title': 'Competencias Técnicas',
       'faq.subtitle': '// FAQ',
-      'faq.title': 'Preguntas Frequentes',
+      'faq.title': 'Preguntas Frecuentes',
       'faq.q1': '¿Estás disponible para trabajo remoto o reubicación?',
       'faq.a1': '¡Sí! Disponible para trabajo remoto e internacional. Reubicación internacional por cuenta propia mediante oferta laboral.',
       'faq.q2': '¿Cuál es tu principal stack técnico?',
@@ -327,51 +413,135 @@ document.addEventListener('DOMContentLoaded', () => {
       'faq.a4': 'Portugués (Nativo), Inglés (B1) y Español (B1) para comunicación profesional y lectura técnica.',
       'contact.subtitle': '// HABLEMOS',
       'contact.title': '¿Listo para construir software excepcional?',
-      'contact.desc': '¡Contáctame directamente para contratación remota, proyectos o mediante Colmeia Agência Digital!',
+      'contact.desc': '¡Contáctame directamente para contratación remota, proyectos o mediante <strong>Colmeia Agência Digital</strong>!',
       'form.name': 'Tu Nombre',
       'form.email': 'Tu Email',
       'form.msg': 'Tu Mensaje',
       'form.btnSend': 'Enviar Mensaje',
-      'footer.downloads': 'Descargar CV:'
+      'footer.downloads': 'Descargar CV:',
+      "meta.title": "Gabriel Gadelha | Desarrollador Django & Python | Colmeia Agência Digital",
+      "meta.description": "Portafolio profesional de Gabriel Gadelha da Silva - Desarrollador Django, Python y Full-Stack, fundador de Colmeia Agência Digital. Especializado en APIs REST, automatización y desarrollo de sistemas.",
+      "ui.menuOpen": "Abrir menú",
+      "ui.menuClose": "Cerrar menú",
+      "exp.ownAgency": "Agencia Propia",
+      "exp.periodColmeia": "2025 – Presente | Remoto",
+      "exp.periodBringel": "Abr 2025 – May 2026 | Manaus, Brasil",
+      "exp.periodRecent": "May 2026 – Presente | Remoto",
+      "tag.geo": "Geolocalización",
+      "tag.agency": "Agencia Digital",
+      "proj.colmeiaBadge": "Mi Agencia Digital",
+      "proj.colmeiaBtn": "Visitar Colmeia Agencia",
+      "hl.colmeia1": "Sistemas y Plataformas Web",
+      "hl.colmeia2": "Diseño de Alta Conversión",
+      "hl.colmeia3": "Automatización y Rendimiento",
+      "hl.sched1": "20+ Endpoints REST",
+      "hl.sched2": "Autenticación JWT",
+      "hl.perpetuo2": "Enrutamiento Inteligente de LLMs",
+      "hl.perpetuo3": "Arquitectura BYOK",
+      "hl.wa1": "2.500+ Mensajes/Mes",
+      "hl.wa2": "Programación de Tareas",
+      "hl.wa3": "Logs de Auditoría",
+      "hl.logistics3": "Seguimiento en Tiempo Real",
+      "badge.sched": "Django y Producción",
+      "badge.wa": "Automatización y Mensajería",
+      "badge.logistics": "Logística y Seguimiento",
+      "skills.cat1": "Backend y Lenguajes",
+      "skills.cat3": "Bases de Datos",
+      "skills.cat4": "DevOps e Infraestructura",
+      "skills.cat5": "Automatización, Scraping e Ingeniería con IA",
+      "pill.dom": "Manipulación del DOM",
+      "pill.ui": "Componentes UI/UX",
+      "pill.norm": "Normalización de Datos",
+      "pill.query": "Optimización de Consultas",
+      "contact.lblAgency": "Mi Agencia Digital:",
+      "contact.lblEmail": "Email:",
+      "form.phName": "Ej: María García",
+      "form.phEmail": "maria@empresa.com",
+      "form.phMsg": "Describe tu proyecto u oportunidad...",
+      "form.feedback": "Abriendo tu aplicación de correo... Si no pasa nada, escribe a gabrielgadelha.dev@gmail.com.",
+      "form.subject": "Contacto de {name} vía Portafolio",
+      "footer.founder": "Fundador de",
+      "footer.rights": "Todos los derechos reservados."
     }
   };
 
+  const SUPPORTED_LANGS = ['pt', 'en', 'es'];
+  const HTML_LANG = { pt: 'pt-BR', en: 'en', es: 'es' };
+  const STORAGE_KEY = 'gg-lang';
   let currentLang = 'pt';
-  const langIndicator = document.getElementById('langIndicator');
 
-  function setLanguage(lang, index) {
+  const t = (key) => (translations[currentLang] && translations[currentLang][key]) || translations.pt[key] || '';
+
+  const langIndicator = document.getElementById('langIndicator');
+  const langButtons = document.querySelectorAll('.lang-btn');
+  const mobileToggle = document.getElementById('mobileToggle');
+
+  function moveLangIndicator(btn) {
+    if (!langIndicator || !btn) return;
+    langIndicator.style.transform = `translateX(${btn.offsetLeft - langIndicator.offsetLeft}px)`;
+  }
+
+  function detectLanguage() {
+    try {
+      const saved = localStorage.getItem(STORAGE_KEY);
+      if (SUPPORTED_LANGS.includes(saved)) return saved;
+    } catch (_) { /* storage unavailable */ }
+    const browser = (navigator.languages || [navigator.language || 'pt'])
+      .map(l => (l || '').slice(0, 2).toLowerCase())
+      .find(l => SUPPORTED_LANGS.includes(l));
+    return browser || 'pt';
+  }
+
+  function setLanguage(lang, { persist = true } = {}) {
     if (!translations[lang]) return;
     currentLang = lang;
+    const dict = translations[lang];
 
-    // Smooth Spring Micro-Animation for the Sliding Blue Indicator
-    if (langIndicator && index !== undefined) {
-      const offset = index * 36;
-      langIndicator.style.transform = `translateX(${offset}px)`;
-    }
+    document.documentElement.lang = HTML_LANG[lang];
+    if (dict['meta.title']) document.title = dict['meta.title'];
+    const metaDesc = document.querySelector('meta[name="description"]');
+    if (metaDesc && dict['meta.description']) metaDesc.setAttribute('content', dict['meta.description']);
 
-    document.querySelectorAll('.lang-btn').forEach(btn => {
-      if (btn.getAttribute('data-lang') === lang) {
-        btn.classList.add('active');
-      } else {
-        btn.classList.remove('active');
-      }
+    langButtons.forEach(btn => {
+      const active = btn.dataset.lang === lang;
+      btn.classList.toggle('active', active);
+      btn.setAttribute('aria-pressed', String(active));
+      if (active) moveLangIndicator(btn);
     });
 
     document.querySelectorAll('[data-i18n]').forEach(el => {
-      const key = el.getAttribute('data-i18n');
-      if (translations[lang][key]) {
-        el.innerHTML = translations[lang][key];
-      }
+      const value = dict[el.dataset.i18n];
+      if (value) el.innerHTML = value;
     });
+
+    document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+      const value = dict[el.dataset.i18nPlaceholder];
+      if (value) el.setAttribute('placeholder', value);
+    });
+
+    if (mobileToggle) {
+      const open = mobileToggle.getAttribute('aria-expanded') === 'true';
+      mobileToggle.setAttribute('aria-label', t(open ? 'ui.menuClose' : 'ui.menuOpen'));
+    }
+
+    if (persist) {
+      try { localStorage.setItem(STORAGE_KEY, lang); } catch (_) { /* storage unavailable */ }
+    }
   }
 
-  document.querySelectorAll('.lang-btn').forEach(btn => {
-    btn.addEventListener('click', () => {
-      const lang = btn.getAttribute('data-lang');
-      const idx = parseInt(btn.getAttribute('data-index') || '0', 10);
-      setLanguage(lang, idx);
-    });
+  langButtons.forEach(btn => {
+    btn.addEventListener('click', () => setLanguage(btn.dataset.lang));
   });
+
+  setLanguage(detectLanguage(), { persist: false });
+
+  // Keep the indicator aligned once web fonts / layout settle
+  window.addEventListener('load', () => {
+    moveLangIndicator(document.querySelector('.lang-btn.active'));
+  });
+
+  const yearEl = document.getElementById('year');
+  if (yearEl) yearEl.textContent = new Date().getFullYear();
 
   // ==========================================
   // 2. CV DROPDOWN TOGGLE
@@ -380,64 +550,74 @@ document.addEventListener('DOMContentLoaded', () => {
   const cvMenu = document.getElementById('cvMenu');
 
   if (cvDropdownBtn && cvMenu) {
+    const setCvMenu = (open) => {
+      cvMenu.classList.toggle('show', open);
+      cvDropdownBtn.setAttribute('aria-expanded', String(open));
+    };
+
     cvDropdownBtn.addEventListener('click', (e) => {
       e.stopPropagation();
-      cvMenu.classList.toggle('show');
+      setCvMenu(!cvMenu.classList.contains('show'));
     });
 
-    document.addEventListener('click', () => {
-      cvMenu.classList.remove('show');
+    document.addEventListener('click', () => setCvMenu(false));
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && cvMenu.classList.contains('show')) {
+        setCvMenu(false);
+        cvDropdownBtn.focus();
+      }
     });
   }
 
   // ==========================================
-  // 3. NAVBAR SCROLL EFFECT & MOBILE MENU
+  // 3. MOBILE MENU & ACTIVE SECTION TRACKING
   // ==========================================
-  const mobileToggle = document.getElementById('mobileToggle');
   const navLinks = document.getElementById('navLinks');
 
   if (mobileToggle && navLinks) {
-    mobileToggle.addEventListener('click', () => {
-      navLinks.classList.toggle('active');
-      const icon = mobileToggle.querySelector('i');
-      if (navLinks.classList.contains('active')) {
-        icon.classList.remove('fa-bars');
-        icon.classList.add('fa-xmark');
-      } else {
-        icon.classList.remove('fa-xmark');
-        icon.classList.add('fa-bars');
-      }
-    });
+    const icon = mobileToggle.querySelector('i');
 
-    navLinks.querySelectorAll('.nav-link').forEach(link => {
-      link.addEventListener('click', () => {
-        navLinks.classList.remove('active');
-        const icon = mobileToggle.querySelector('i');
-        icon.classList.remove('fa-xmark');
-        icon.classList.add('fa-bars');
-      });
+    const setMenu = (open) => {
+      navLinks.classList.toggle('active', open);
+      document.body.classList.toggle('menu-open', open);
+      mobileToggle.setAttribute('aria-expanded', String(open));
+      mobileToggle.setAttribute('aria-label', t(open ? 'ui.menuClose' : 'ui.menuOpen'));
+      if (icon) {
+        icon.classList.toggle('fa-bars', !open);
+        icon.classList.toggle('fa-xmark', open);
+      }
+    };
+
+    mobileToggle.addEventListener('click', () => setMenu(!navLinks.classList.contains('active')));
+    navLinks.querySelectorAll('.nav-link').forEach(link => link.addEventListener('click', () => setMenu(false)));
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && navLinks.classList.contains('active')) {
+        setMenu(false);
+        mobileToggle.focus();
+      }
     });
   }
 
-  // Active section link tracking
-  const sections = document.querySelectorAll('section[id]');
-  window.addEventListener('scroll', () => {
-    const scrollY = window.pageYOffset;
-    sections.forEach(current => {
-      const sectionHeight = current.offsetHeight;
-      const sectionTop = current.offsetTop - 140;
-      const sectionId = current.getAttribute('id');
-      const link = document.querySelector(`.nav-links a[href*=${sectionId}]`);
-
-      if (link) {
-        if (scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
-          link.classList.add('active');
-        } else {
-          link.classList.remove('active');
-        }
-      }
-    });
+  const navLinkMap = new Map();
+  document.querySelectorAll('.nav-links a[href^="#"]').forEach(link => {
+    navLinkMap.set(link.getAttribute('href').slice(1), link);
   });
+
+  if ('IntersectionObserver' in window && navLinkMap.size) {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        navLinkMap.forEach((link, id) => {
+          const active = id === entry.target.id;
+          link.classList.toggle('active', active);
+          if (active) link.setAttribute('aria-current', 'true');
+          else link.removeAttribute('aria-current');
+        });
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+
+    document.querySelectorAll('section[id]').forEach(section => observer.observe(section));
+  }
 
   // ==========================================
   // 4. PROJECT FILTERING
@@ -447,18 +627,16 @@ document.addEventListener('DOMContentLoaded', () => {
 
   filterBtns.forEach(btn => {
     btn.addEventListener('click', () => {
-      filterBtns.forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
+      filterBtns.forEach(b => {
+        const active = b === btn;
+        b.classList.toggle('active', active);
+        b.setAttribute('aria-pressed', String(active));
+      });
 
-      const filterValue = btn.getAttribute('data-filter');
-
+      const filterValue = btn.dataset.filter;
       projectCards.forEach(card => {
-        const category = card.getAttribute('data-category');
-        if (filterValue === 'all' || category === filterValue) {
-          card.classList.remove('hide');
-        } else {
-          card.classList.add('hide');
-        }
+        const visible = filterValue === 'all' || card.dataset.category === filterValue;
+        card.classList.toggle('hide', !visible);
       });
     });
   });
@@ -468,22 +646,23 @@ document.addEventListener('DOMContentLoaded', () => {
   // ==========================================
   const faqItems = document.querySelectorAll('.faq-item');
 
+  const setFaq = (item, open) => {
+    item.classList.toggle('active', open);
+    const btn = item.querySelector('.faq-question');
+    if (btn) btn.setAttribute('aria-expanded', String(open));
+  };
+
   faqItems.forEach(item => {
     const questionBtn = item.querySelector('.faq-question');
+    if (!questionBtn) return;
     questionBtn.addEventListener('click', () => {
       const isActive = item.classList.contains('active');
-
-      faqItems.forEach(i => i.classList.remove('active'));
-
-      if (!isActive) {
-        item.classList.add('active');
-      }
+      faqItems.forEach(i => setFaq(i, false));
+      if (!isActive) setFaq(item, true);
     });
   });
 
-  if (faqItems.length > 0) {
-    faqItems[0].classList.add('active');
-  }
+  if (faqItems.length > 0) setFaq(faqItems[0], true);
 
   // ==========================================
   // 6. CONTACT FORM SUBMISSION HANDLER
@@ -494,19 +673,17 @@ document.addEventListener('DOMContentLoaded', () => {
   if (contactForm) {
     contactForm.addEventListener('submit', (e) => {
       e.preventDefault();
-      const name = document.getElementById('name').value;
-      const email = document.getElementById('email').value;
-      const message = document.getElementById('message').value;
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const message = document.getElementById('message').value.trim();
 
-      const subject = encodeURIComponent(`Contato de ${name} via Portfólio`);
-      const body = encodeURIComponent(`Nome: ${name}\nEmail: ${email}\n\nMensagem:\n${message}`);
+      const subject = encodeURIComponent(t('form.subject').replace('{name}', name));
+      const body = encodeURIComponent(`${name} <${email}>\n\n${message}`);
       window.location.href = `mailto:gabrielgadelha.dev@gmail.com?subject=${subject}&body=${body}`;
 
       if (formFeedback) {
-        formFeedback.style.color = '#0052ff';
-        formFeedback.textContent = currentLang === 'pt' ? 'Redirecionando para seu aplicativo de e-mail...' :
-                                   currentLang === 'en' ? 'Redirecting to your email client...' :
-                                   'Redirigiendo a tu cliente de correo...';
+        formFeedback.style.color = 'var(--blue-hover)';
+        formFeedback.textContent = t('form.feedback');
       }
     });
   }
