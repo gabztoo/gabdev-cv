@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="UTF-8">
+<title>Gabriel Gadelha da Silva — Currículum (Chile)</title>
+<!--
+  Currículum en español orientado al mercado chileno.
+  Para regenerar el PDF: node cv/build-pdf.js  (genera assets/cv-es.pdf)
+-->
+<style>
+  @page { size: A4; margin: 10mm 12mm 9mm; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: Carlito, Calibri, "Helvetica Neue", Arial, sans-serif;
+    font-size: 9.3pt;
+    line-height: 1.3;
+    color: #1f2937;
+  }
+  a { color: inherit; text-decoration: none; }
+  header { text-align: center; margin-bottom: 9pt; }
+  h1 { font-size: 19pt; letter-spacing: 1.2pt; font-weight: 800; color: #0b1220; }
+  .role { font-size: 10.5pt; font-weight: 600; color: #0052ff; margin-top: 1pt; }
+  .meta { margin-top: 4pt; color: #374151; }
+  .meta strong { color: #047857; font-weight: 700; }
+  .contact { margin-top: 2pt; color: #4b5563; font-size: 8.8pt; }
+  .sep { color: #9ca3af; margin: 0 4pt; }
+
+  h2 {
+    font-size: 10.2pt;
+    text-transform: uppercase;
+    letter-spacing: 1pt;
+    color: #0b1220;
+    border-bottom: 1.2pt solid #0052ff;
+    padding-bottom: 2pt;
+    margin: 7pt 0 4pt;
+  }
+  p.summary { text-align: justify; }
+
+  .job { margin-bottom: 5pt; break-inside: avoid; }
+  .job-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8pt; }
+  .company { font-weight: 700; font-size: 9.9pt; color: #0b1220; }
+  .where { color: #4b5563; font-size: 8.8pt; white-space: nowrap; }
+  .title { font-style: italic; color: #374151; }
+  .dates { color: #4b5563; font-size: 8.8pt; white-space: nowrap; }
+  ul { margin: 2pt 0 2pt 12pt; }
+  li { margin-bottom: 0.6pt; padding-left: 1pt; }
+  li::marker { color: #0052ff; }
+  .tech { color: #4b5563; font-size: 8.6pt; }
+  .tech b { color: #374151; font-weight: 600; }
+
+  .grid { display: grid; grid-template-columns: 1.7fr 1fr; gap: 0 16pt; }
+  .skills p, .side p { margin-bottom: 2.4pt; }
+  .skills b, .side b { color: #0b1220; font-weight: 600; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>GABRIEL GADELHA DA SILVA</h1>
+  <div class="role">Ingeniero de Software · Desarrollador Backend y Full-Stack</div>
+  <div class="meta">
+    Manaos, Brasil → disponible en <b>Santiago, Chile</b>
+    <span class="sep">•</span>
+    Brasileño: <strong>residencia Mercosur, sin patrocinio de visa</strong>
+  </div>
+  <div class="contact">
+    <a href="mailto:gabrielgadelha.dev@gmail.com">gabrielgadelha.dev@gmail.com</a><span class="sep">•</span>+55 92 98418-2265<span class="sep">•</span><a href="https://linkedin.com/in/gabrielgadelha-dev">linkedin.com/in/gabrielgadelha-dev</a><span class="sep">•</span><a href="https://github.com/gabztoo">github.com/gabztoo</a><span class="sep">•</span><a href="https://gabdev-cv.vercel.app">gabdev-cv.vercel.app</a>
+  </div>
+</header>
+
+<h2>Perfil profesional</h2>
+<p class="summary">
+  Ingeniero de Software con experiencia en el desarrollo y mantenimiento de sistemas en producción: backend, frontend,
+  bases de datos, integraciones, automatización y CI/CD con Python, Django, PHP, TypeScript, Angular y React.
+  Automatizaciones que redujeron ~40 % las tareas repetitivas y optimizaciones que bajaron hasta 20 % los tiempos de
+  procesamiento. Me traslado a Santiago y busco un cargo presencial, híbrido o remoto en desarrollo, soporte de aplicaciones o TI.
+</p>
+
+<h2>Experiencia profesional</h2>
+
+<div class="job">
+  <div class="job-head"><span class="company">IB Investimentos</span><span class="where">Remoto</span></div>
+  <div class="job-head"><span class="title">Desarrollador Full-Stack · Profesional independiente</span><span class="dates">may. 2026 – actualidad</span></div>
+  <ul>
+    <li>Diseñé la arquitectura y desarrollé de punta a punta <b>Hydra OS</b>, un ERP financiero que gestiona una cartera de aprox. <b>R$ 2 millones</b>, desde el levantamiento de requisitos hasta el despliegue y soporte en producción.</li>
+    <li>Implementé <b>4 flujos críticos de negocio</b> (contratos, cuotas, pagos y administración) con PHP, React y TypeScript.</li>
+    <li>Diseñé el modelo relacional en MySQL e integré 3 instancias de Evolution API, automatizando <b>más de 5.000 mensajes al mes</b>.</li>
+  </ul>
+  <div class="tech"><b>Tecnologías:</b> PHP, React, TypeScript, MySQL, APIs REST, Evolution API, Docker, Linux, Nginx</div>
+</div>
+
+<div class="job">
+  <div class="job-head"><span class="company">Spaay</span><span class="where">Manaos, Brasil · Híbrido</span></div>
+  <div class="job-head"><span class="title">Ingeniero de Software · Jornada completa</span><span class="dates">feb. 2026 – oct. 2026</span></div>
+  <ul>
+    <li>Desarrollé <b>más de 5 flujos RPA</b> con Python y Playwright, reduciendo cerca de un <b>30 %</b> el tiempo de ejecución manual.</li>
+    <li>Implementé funcionalidades logísticas en PHP para seguimiento de entregas, geolocalización, visualización de rutas y gestión de estados.</li>
+    <li>Automaticé la extracción, validación y sincronización de datos mediante APIs REST, webhooks y tareas programadas, reduciendo cerca de un <b>40 %</b> las tareas operativas repetitivas.</li>
+    <li>Optimicé procesos de backend y consultas SQL, reduciendo <b>hasta un 20 %</b> los tiempos de procesamiento; mejoré la confiabilidad con reintentos, timeouts y manejo de excepciones, e investigué incidencias en producción con logs, APIs y trazas del navegador.</li>
+  </ul>
+  <div class="tech"><b>Tecnologías:</b> PHP, Python, Playwright, JavaScript, SQL, APIs REST, webhooks, Git, RPA</div>
+</div>
+
+<div class="job">
+  <div class="job-head"><span class="company">Grupo Bringel</span><span class="where">Manaos, Brasil · Presencial</span></div>
+  <div class="job-head"><span class="title">Ingeniero de Software · Jornada completa</span><span class="dates">mar. 2025 – abr. 2026</span></div>
+  <ul>
+    <li>Participé en todo el ciclo de <b>SISUMS</b>, sistema corporativo en producción: levantamiento de requisitos, modelado relacional, APIs, interfaces, integraciones, pruebas y despliegue.</li>
+    <li>Desarrollé y mantuve <b>más de 20 endpoints REST</b> con Django REST Framework, autenticación JWT y control de acceso basado en roles (RBAC).</li>
+    <li>Construí interfaces con Angular y TypeScript integradas a APIs REST, usando PrimeNG y Tailwind CSS.</li>
+    <li>Implementé la importación y el procesamiento de <b>más de 1.300 registros</b> de SISREG (normalización, deduplicación y validación) e integré la API de Meta y webhooks para automatizar comunicaciones y actualizaciones de estado.</li>
+  </ul>
+  <div class="tech"><b>Tecnologías:</b> Python, Django, DRF, Angular, TypeScript, PostgreSQL, SQLite, APIs REST, JWT, Playwright, Azure DevOps</div>
+</div>
+
+<div class="job">
+  <div class="job-head"><span class="company">Hospital Santa Júlia</span><span class="where">Manaos, Brasil · Presencial</span></div>
+  <div class="job-head"><span class="title">Práctica profesional en Soporte TI</span><span class="dates">nov. 2024 – abr. 2025</span></div>
+  <ul>
+    <li>Soporte técnico N1/N2 presencial y remoto: configuración de equipos, dominio Windows, VPN, redes e impresoras; acceso remoto (AnyDesk, VNC) y gestión de tickets e inventario en GLPI.</li>
+  </ul>
+</div>
+
+<h2>Proyecto destacado</h2>
+<div class="job">
+  <div class="job-head"><span class="company">Perpetuo — AI Gateway</span><span class="dates">may. 2025 – sep. 2025</span></div>
+  <ul>
+    <li>Gateway de IA con FastAPI que integra <b>5 proveedores de LLM</b>, con enrutamiento inteligente y arquitectura BYOK; resiliencia ante fallas con health checks, reintentos, timeouts y cadenas de fallback, validada con <b>más de 1.000 solicitudes de prueba</b>.</li>
+  </ul>
+</div>
+
+<div class="grid">
+  <div class="skills">
+    <h2>Competencias técnicas</h2>
+    <p><b>Backend:</b> Python, Django, DRF, FastAPI, PHP, APIs REST, JWT</p>
+    <p><b>Frontend:</b> React, Angular, TypeScript, JavaScript, PrimeNG, Tailwind CSS</p>
+    <p><b>Bases de datos:</b> PostgreSQL, MySQL, SQLite</p>
+    <p><b>DevOps y automatización:</b> Docker, Linux, Nginx, Git, Azure DevOps, CI/CD, Playwright, RPA</p>
+    <p><b>Soporte:</b> análisis de logs, causa raíz, Postman, Swagger/OpenAPI, GLPI, redes</p>
+    <p><b>IA y métodos:</b> desarrollo asistido por IA, APIs de LLM, TDD, SDD</p>
+  </div>
+  <div class="side">
+    <h2>Formación</h2>
+    <p><b>Tecnólogo en Análisis y Desarrollo de Sistemas</b><br>Centro Universitario FAMETRO · 2023 – 2026</p>
+    <p><b>Certificación SOC Analyst</b> — IBSEC · vigente hasta 2028</p>
+    <h2>Idiomas</h2>
+    <p><b>Portugués</b> nativo · <b>Español</b> B1 · <b>Inglés</b> B1</p>
+  </div>
+</div>
+
+</body>
+</html>

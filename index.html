@@ -21,6 +21,7 @@
   <meta property="og:locale" content="pt_BR">
   <meta property="og:locale:alternate" content="en_US">
   <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="es_CL">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Gabriel Gadelha | Engenheiro de Software Backend & Full-Stack">
   <meta name="twitter:description" content="APIs REST, sistemas corporativos e automação. Fundador da Colmeia Agência Digital.">
@@ -37,6 +38,8 @@
     "image": "https://gabdev-cv.vercel.app/assets/profile.jpg",
     "email": "mailto:gabrielgadelha.dev@gmail.com",
     "address": { "@type": "PostalAddress", "addressLocality": "Manaus", "addressRegion": "AM", "addressCountry": "BR" },
+    "nationality": { "@type": "Country", "name": "Brazil" },
+    "seeks": { "@type": "Demand", "description": "Software engineering roles in Santiago, Chile (on-site, hybrid or remote)" },
     "alumniOf": { "@type": "CollegeOrUniversity", "name": "FAMETRO" },
     "worksFor": { "@type": "Organization", "name": "Colmeia Agência Digital", "url": "https://colmeia-agencia-digital.vercel.app/" },
     "knowsAbout": ["Python", "Django", "Django REST Framework", "FastAPI", "PHP", "React", "Angular", "TypeScript", "PostgreSQL", "MySQL", "Docker", "Playwright"],
@@ -104,6 +107,11 @@
         
         <!-- LEFT CONTENT -->
         <div class="hero-content">
+          <div class="availability-chip">
+            <span class="availability-dot" aria-hidden="true"></span>
+            <img src="assets/flags/cl.svg" alt="" class="inline-flag" width="18" height="18">
+            <span data-i18n="hero.availability">Disponível para trabalhar no Chile · Sem necessidade de patrocínio de visto</span>
+          </div>
           <h1 class="hero-title">
             <span class="title-greeting" data-i18n="hero.greetingPrefix">Olá! Eu sou Gabriel Gadelha, criando</span><br>
             <span class="title-highlight" data-i18n="hero.greetingHighlight">Sistemas & APIs de Alto Desempenho.</span>
@@ -253,11 +261,15 @@
               </div>
               <div class="stat-row">
                 <span class="stat-lbl" data-i18n="about.lblLocation">Localização:</span>
-                <span class="stat-val">Manaus, AM - Brasil <img src="assets/flags/br.svg" alt="" class="inline-flag" width="18" height="18"></span>
+                <span class="stat-val"><span data-i18n="about.valLocation">Manaus, Brasil → Santiago, Chile</span> <img src="assets/flags/cl.svg" alt="" class="inline-flag" width="18" height="18"></span>
               </div>
               <div class="stat-row">
                 <span class="stat-lbl" data-i18n="about.lblWork">Modalidade:</span>
-                <span class="stat-val highlight-green" data-i18n="about.valWork">Remoto & Relocação Internacional</span>
+                <span class="stat-val highlight-green" data-i18n="about.valWork">Presencial em Santiago (Chile), híbrido ou remoto</span>
+              </div>
+              <div class="stat-row">
+                <span class="stat-lbl" data-i18n="about.lblVisa">Visto:</span>
+                <span class="stat-val highlight-green" data-i18n="about.valVisa">Residência Mercosul — sem patrocínio</span>
               </div>
               <div class="stat-row">
                 <span class="stat-lbl" data-i18n="about.lblEmail">Email:</span>
@@ -763,11 +775,11 @@
 
           <div class="faq-item glass-card">
             <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-a1" id="faq-q1">
-              <span data-i18n="faq.q1">Você está disponível para trabalho remoto ou recolocação?</span>
+              <span data-i18n="faq.q1">Você está disponível para trabalhar no Chile?</span>
               <i class="fa-solid fa-chevron-down faq-icon" aria-hidden="true"></i>
             </button>
             <div class="faq-answer" id="faq-a1" role="region" aria-labelledby="faq-q1">
-              <p data-i18n="faq.a1">Sim! Estou totalmente disponível para contratação em modalidade 100% remota para empresas no Brasil ou no exterior. Além disso, estou aberto a oportunidades de recolocação internacional por minha própria conta mediante oferta de trabalho formal.</p>
+              <p data-i18n="faq.a1">Sim! Estou me preparando para morar em <strong>Santiago, Chile</strong>, e estou disponível para vagas presenciais, híbridas ou remotas. Como brasileiro, tenho direito à residência temporária pelo Acordo de Residência do Mercosul, então a empresa <strong>não precisa patrocinar visto</strong>. Também sigo aberto a vagas 100% remotas.</p>
             </div>
           </div>
 
@@ -814,7 +826,7 @@
             <div class="contact-info">
               <span class="section-subtitle" data-i18n="contact.subtitle">// VAMOS CONVERSAR</span>
               <h2 class="contact-title" data-i18n="contact.title">Pronto para construir soluções excepcionais?</h2>
-              <p class="contact-desc" data-i18n="contact.desc">Seja para contratação remota, projeto freelance ou desenvolvimento através da <strong>Colmeia Agência Digital</strong>, entre em contato direto!</p>
+              <p class="contact-desc" data-i18n="contact.desc">Seja para uma vaga no Chile, contratação remota, projeto freelance ou desenvolvimento através da <strong>Colmeia Agência Digital</strong>, entre em contato direto!</p>
 
               <div class="contact-methods">
                 <a href="https://colmeia-agencia-digital.vercel.app/" target="_blank" rel="noopener noreferrer" class="contact-item highlight-agency-item">
