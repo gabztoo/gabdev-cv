@@ -1,0 +1,54 @@
+# Gabriel Gadelha da Silva
+
+> Brazilian Software Engineer (Backend & Full-Stack) from Manaus, Brazil, specializing in Python, Django, PHP, TypeScript, React and Angular. Production experience with REST APIs, financial ERPs and RPA automation. Founder of Colmeia Agência Digital. Available to work in Santiago, Chile (on-site, hybrid or remote) with no visa sponsorship needed (Mercosur Residence Agreement), and open to fully remote roles.
+
+Also known as: Gabriel Gadelha, gabztoo (GitHub).
+Languages: Portuguese (native), Spanish (B1), English (B1).
+Location: Manaus, Amazonas, Brazil, relocating to Santiago, Chile.
+
+## Portfolio (each language has its own static page)
+
+- [Português](https://gabdev-cv.vercel.app/): portfolio in Portuguese
+- [English](https://gabdev-cv.vercel.app/en/): portfolio in English
+- [Español (Chile)](https://gabdev-cv.vercel.app/es/): portafolio en español
+
+## Résumé / CV (PDF)
+
+- [CV en español (Chile)](https://gabdev-cv.vercel.app/assets/cv-es.pdf)
+- [CV in English](https://gabdev-cv.vercel.app/assets/cv-en.pdf)
+- [Currículo em português](https://gabdev-cv.vercel.app/assets/cv-pt.pdf)
+
+## Experience
+
+- **IB Investimentos** (remote, May 2026 – present). Full-Stack Developer, independent contractor. Designed and built Hydra OS end-to-end, a financial ERP managing an investment portfolio of about R$2 million. Implemented 4 critical business workflows (contracts, installments, payments, administration) with PHP, React and TypeScript. Designed the MySQL data model and integrated 3 Evolution API instances, automating 5,000+ messages per month. Stack: PHP, React, TypeScript, MySQL, Docker, Linux, Nginx.
+- **Spaay** (Manaus, hybrid, Feb 2026 – Oct 2026). Software Engineer, full-time. Built 5+ RPA workflows with Python and Playwright (about 30% less manual execution time). Logistics features in PHP: delivery tracking, geolocation, route visualization, status management. Automated data extraction, validation and synchronization with REST APIs, webhooks and scheduled jobs (about 40% fewer repetitive operational steps). Optimized backend processes and SQL queries (up to 20% faster processing).
+- **Grupo Bringel** (Manaus, on-site, Mar 2025 – Apr 2026). Software Engineer, full-time. Worked end-to-end on SISUMS, a production corporate system. Built and maintained 20+ REST API endpoints with Django REST Framework, JWT authentication and role-based access control. Angular/TypeScript frontends with PrimeNG and Tailwind CSS. SISREG import and processing of 1,300+ records; Meta API and webhook integrations.
+- **Hospital Santa Júlia** (Manaus, Nov 2024 – Apr 2025). IT Support intern: on-site and remote L1/L2 support, Windows domain, VPN, networking, GLPI.
+- **Colmeia Agência Digital** (2025 – present). Founder and full-stack developer of a digital agency building web systems, landing pages and automations: https://colmeia-agencia-digital.vercel.app/
+
+## Projects
+
+- **Hydra OS**: financial ERP (PHP, React, TypeScript, MySQL, Evolution API, Docker).
+- **SISUMS**: corporate scheduling system at Grupo Bringel (Python, Django, DRF, Angular, PostgreSQL).
+- **Perpetuo AI Gateway** (May – Sep 2025): FastAPI gateway integrating 5 LLM providers with smart routing, BYOK architecture, health checks, retries, timeouts and fallback chains; validated with 1,000+ test requests.
+- **RPA automations**: Python + Playwright workflows for data extraction, validation and synchronization.
+
+## Skills
+
+- Backend: Python, Django, Django REST Framework, FastAPI, PHP, REST APIs, JWT
+- Frontend: React, Angular, TypeScript, JavaScript, PrimeNG, Tailwind CSS
+- Databases: PostgreSQL, MySQL, SQLite
+- DevOps & automation: Docker, Linux, Nginx, Git, Azure DevOps, CI/CD, Playwright, RPA, webhooks
+- Support: log analysis, root cause analysis, Postman, Swagger/OpenAPI, GLPI, networking
+- AI: AI-assisted development, LLM APIs, TDD, Spec-Driven Development
+
+## Education & certification
+
+- Technology Degree in Systems Analysis and Development, Centro Universitário FAMETRO (2023 – 2026)
+- SOC Analyst certification, IBSEC (valid through 2028)
+
+## Contact
+
+- [Contact section of the portfolio](https://gabdev-cv.vercel.app/es/#contact) (email, WhatsApp, LinkedIn)
+- [LinkedIn](https://www.linkedin.com/in/gabrielgadelha-dev)
+- [GitHub](https://github.com/gabztoo)

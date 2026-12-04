@@ -113,8 +113,8 @@ document.addEventListener('DOMContentLoaded', () => {
       'form.msg': 'Sua Mensagem',
       'form.btnSend': 'Enviar Mensagem',
       'footer.downloads': 'Baixar Currículo:',
-      "meta.title": "Gabriel Gadelha | Engenheiro de Software Backend & Full-Stack",
-      "meta.description": "Portfólio de Gabriel Gadelha da Silva — Engenheiro de Software Backend e Full-Stack (Python, Django, PHP, React, Angular) e fundador da Colmeia Agência Digital. APIs REST, ERPs, automação e RPA.",
+      "meta.title": "Gabriel Gadelha | Engenheiro de Software Python/Django · Full-Stack",
+      "meta.description": "Engenheiro de Software Backend e Full-Stack (Python, Django, PHP, React). APIs REST, ERPs e automação RPA. Disponível para trabalhar em Santiago, Chile, ou remoto.",
       "ui.menuOpen": "Abrir menu",
       "ui.menuClose": "Fechar menu",
       "exp.ownAgency": "Agência Própria",
@@ -173,7 +173,9 @@ document.addEventListener('DOMContentLoaded', () => {
       "hero.availability": "Disponível para trabalhar no Chile · Sem necessidade de patrocínio de visto",
       "about.valLocation": "Manaus, Brasil → Santiago, Chile",
       "about.lblVisa": "Visto:",
-      "about.valVisa": "Residência Mercosul — sem patrocínio"
+      "about.valVisa": "Residência Mercosul — sem patrocínio",
+      "faq.q5": "O que você já entregou em produção?",
+      "faq.a5": "Entre os destaques: o <strong>Hydra OS</strong>, um ERP financeiro que gerencia uma carteira de ~R$ 2 milhões e automatiza mais de 5.000 mensagens por mês; o <strong>SISUMS</strong>, sistema corporativo com mais de 20 endpoints REST em Django; e automações RPA com Python e Playwright que reduziram ~40% das etapas operacionais repetitivas e até 20% do tempo de processamento."
     },
     en: {
       'nav.about': 'ABOUT',
@@ -278,8 +280,8 @@ document.addEventListener('DOMContentLoaded', () => {
       'form.msg': 'Your Message',
       'form.btnSend': 'Send Message',
       'footer.downloads': 'Download Resume:',
-      "meta.title": "Gabriel Gadelha | Backend & Full-Stack Software Engineer",
-      "meta.description": "Portfolio of Gabriel Gadelha da Silva — Backend & Full-Stack Software Engineer (Python, Django, PHP, React, Angular) and founder of Colmeia Agência Digital. REST APIs, ERPs, automation and RPA.",
+      "meta.title": "Gabriel Gadelha | Software Engineer (Python/Django, Full-Stack) · Chile",
+      "meta.description": "Backend & Full-Stack Software Engineer (Python, Django, PHP, React). REST APIs, ERPs and RPA automation. Available to work in Santiago, Chile, or remotely.",
       "ui.menuOpen": "Open menu",
       "ui.menuClose": "Close menu",
       "exp.ownAgency": "Own Agency",
@@ -338,7 +340,9 @@ document.addEventListener('DOMContentLoaded', () => {
       "hero.availability": "Available to work in Chile · No visa sponsorship needed",
       "about.valLocation": "Manaus, Brazil → Santiago, Chile",
       "about.lblVisa": "Visa:",
-      "about.valVisa": "Mercosur residence — no sponsorship needed"
+      "about.valVisa": "Mercosur residence — no sponsorship needed",
+      "faq.q5": "What have you shipped to production?",
+      "faq.a5": "Highlights include <strong>Hydra OS</strong>, a financial ERP managing a ~R$2M portfolio and automating 5,000+ messages per month; <strong>SISUMS</strong>, a corporate system with 20+ Django REST endpoints; and Python/Playwright RPA automations that cut repetitive operational steps by ~40% and processing times by up to 20%."
     },
     es: {
       'nav.about': 'SOBRE MÍ',
@@ -443,8 +447,8 @@ document.addEventListener('DOMContentLoaded', () => {
       'form.msg': 'Tu Mensaje',
       'form.btnSend': 'Enviar Mensaje',
       'footer.downloads': 'Descargar CV:',
-      "meta.title": "Gabriel Gadelha | Ingeniero de Software Backend y Full-Stack",
-      "meta.description": "Portafolio de Gabriel Gadelha da Silva — Ingeniero de Software Backend y Full-Stack (Python, Django, PHP, React, Angular) y fundador de Colmeia Agência Digital. APIs REST, ERPs, automatización y RPA.",
+      "meta.title": "Gabriel Gadelha | Ingeniero de Software Python/Django en Santiago, Chile",
+      "meta.description": "Ingeniero de Software Backend y Full-Stack (Python, Django, PHP, React). APIs REST, ERPs y automatización RPA. Disponible en Santiago de Chile, sin patrocinio de visa.",
       "ui.menuOpen": "Abrir menú",
       "ui.menuClose": "Cerrar menú",
       "exp.ownAgency": "Agencia Propia",
@@ -503,7 +507,9 @@ document.addEventListener('DOMContentLoaded', () => {
       "hero.availability": "Disponible para trabajar en Chile · Sin necesidad de patrocinio de visa",
       "about.valLocation": "Manaos, Brasil → Santiago, Chile",
       "about.lblVisa": "Visa:",
-      "about.valVisa": "Residencia Mercosur — sin patrocinio"
+      "about.valVisa": "Residencia Mercosur — sin patrocinio",
+      "faq.q5": "¿Qué has entregado en producción?",
+      "faq.a5": "Entre lo más destacado: <strong>Hydra OS</strong>, un ERP financiero que gestiona una cartera de ~R$ 2 millones y automatiza más de 5.000 mensajes al mes; <strong>SISUMS</strong>, un sistema corporativo con más de 20 endpoints REST en Django; y automatizaciones RPA con Python y Playwright que redujeron ~40 % las tareas repetitivas y hasta un 20 % los tiempos de procesamiento."
     }
   };
 
@@ -523,17 +529,6 @@ document.addEventListener('DOMContentLoaded', () => {
     langIndicator.style.transform = `translateX(${btn.offsetLeft - langIndicator.offsetLeft}px)`;
   }
 
-  function detectLanguage() {
-    try {
-      const saved = localStorage.getItem(STORAGE_KEY);
-      if (SUPPORTED_LANGS.includes(saved)) return saved;
-    } catch (_) { /* storage unavailable */ }
-    const browser = (navigator.languages || [navigator.language || 'pt'])
-      .map(l => (l || '').slice(0, 2).toLowerCase())
-      .find(l => SUPPORTED_LANGS.includes(l));
-    return browser || 'pt';
-  }
-
   function setLanguage(lang, { persist = true } = {}) {
     if (!translations[lang]) return;
     currentLang = lang;
@@ -547,7 +542,8 @@ document.addEventListener('DOMContentLoaded', () => {
     langButtons.forEach(btn => {
       const active = btn.dataset.lang === lang;
       btn.classList.toggle('active', active);
-      btn.setAttribute('aria-pressed', String(active));
+      if (active) btn.setAttribute('aria-current', 'page');
+      else btn.removeAttribute('aria-current');
       if (active) moveLangIndicator(btn);
     });
 
@@ -571,11 +567,17 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
+  // Each language has its own static, indexable URL (/, /en/, /es/).
+  // The switcher links navigate there; we only remember the choice so the
+  // root URL can send returning visitors to their language (see <head>).
   langButtons.forEach(btn => {
-    btn.addEventListener('click', () => setLanguage(btn.dataset.lang));
+    btn.addEventListener('click', () => {
+      try { localStorage.setItem(STORAGE_KEY, btn.dataset.lang); } catch (_) { /* storage unavailable */ }
+    });
   });
 
-  setLanguage(detectLanguage(), { persist: false });
+  const pageLang = (document.documentElement.lang || 'pt').slice(0, 2).toLowerCase();
+  setLanguage(SUPPORTED_LANGS.includes(pageLang) ? pageLang : 'pt', { persist: false });
 
   // Keep the indicator aligned once web fonts / layout settle
   window.addEventListener('load', () => {

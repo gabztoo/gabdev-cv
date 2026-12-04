@@ -1,0 +1,4 @@
+# Build sources and tooling: not part of the published site
+cv/
+scripts/
+README.md
